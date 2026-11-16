@@ -21,4 +21,9 @@ $(".reveal-btn").click(
     }
 );
 
-    $(".clippy").draggable();
+    $(".draggable").draggable({
+        snap: true,
+        grid: [ 40, 40 ],
+        containment: '.container',
+        scroll: false
+    });

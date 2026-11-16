@@ -1,0 +1,129 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #ecece8;
+}
+
+.keyboard-container {
+    display: grid;
+    grid-template-columns: repeat(3, 90px);
+    gap: 10px;
+}
+
+.key {
+    width: 90px;
+    height: 90px;
+
+    background-color: #d4d4d0;
+    border: none;
+
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.key span {
+    display: block;
+    font-size: 12px;
+}
+
+.key:hover {
+    background-color: #b5b5b0;
+}
+
+.phone-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.screen {
+    width: 290px;
+    height: 160px;
+    background-color: #b6c9ac;
+    border: 2px solid #414b40;
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.screen-top,
+.screen-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.screen-text {
+    font-size: 24px;
+}
+
+.screen-text p {
+    margin: 0;
+}
+
+.key {
+    position: relative;
+}
+
+.key.ui-draggable-dragging {
+    z-index: 10;
+}
+
+.screen {
+    position: relative;
+}
+
+/* Resizable Screen Handle */
+
+.screen .ui-resizable-se {
+    width: 15px;
+    height: 15px;
+    background-color: #414b40;
+    cursor: se-resize;
+}
+
+
+/* Draggable buttons */
+
+.key {
+    position: relative;
+}
+
+.key.ui-draggable-dragging {
+    z-index: 10;
+}
+
+/* Draggable and resizable screen */
+
+.screen {
+    position: relative;
+    overflow: hidden;
+}
+
+.screen.ui-draggable-dragging {
+    z-index: 20;
+}
+
+/* Resize handle */
+
+.screen .ui-resizable-se {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    right: 0;
+    bottom: 0;
+    background-color: #414b40;
+    cursor: se-resize;
+}
